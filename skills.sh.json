@@ -1,0 +1,13 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Email productivity",
+      "description": "Safe Gmail triage, label management and recurring mailbox maintenance.",
+      "skills": [
+        "gmail-organizer"
+      ]
+    }
+  ]
+}
